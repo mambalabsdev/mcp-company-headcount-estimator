@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Company Headcount Estimator actor on Apify. Give it a company domain or a list. Each domain returns an employee count band with the source it came from, a confidence score, a size segment, and open jobs per 100 employees.
 
+![Company Headcount Estimator output sample](docs/screenshots/company-headcount-estimator.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
