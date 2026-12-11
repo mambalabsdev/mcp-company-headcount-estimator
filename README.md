@@ -4,7 +4,7 @@
 
 <a href="https://mcprush.com/to/company-headcount-estimator-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/company-headcount-estimator-mcp/card.svg" alt="Company Headcount Estimator MCP server" /></a>
 
-An MCP server for the Mamba Labs Company Headcount Estimator actor on Apify. Give it a company domain or a list. Each domain returns an employee count band with the source it came from and a confidence score.
+An MCP server for the Mamba Labs Company Headcount Estimator actor on Apify. Give it a company domain or a list. Each domain returns an employee count band with the source it came from, a confidence score, a size segment, and open jobs per 100 employees.
 
 ## What's Inside
 
