@@ -1,7 +1,7 @@
 {
   "name": "mamba-company-headcount-estimator",
   "displayName": "Company Headcount Estimator",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "MCP server for Company Headcount Estimator. Employee count band for any company domain from the LinkedIn company size in Google results, Wikidata, and the company site, with the source and a confidence score. Never opens linkedin.com. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-company-headcount-estimator@1.0.2"
+        "@mambalabsdev/mcp-company-headcount-estimator@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
